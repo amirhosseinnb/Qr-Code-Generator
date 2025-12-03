@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QR Code Generator | تولیدکننده QR کد</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Qr Code Generator</h1>
+      <p>متن، لینک یا هر اطلاعاتی را به QR کد تبدیل کنید</p>
+    </div>
+
+    <div class="input-group">
+      <div class="input-wrapper">
+        <span class="input-icon">📝</span>
+        <input
+          id="text-input"
+          type="text"
+          placeholder="متن یا لینک خود را وارد کنید..."
+        />
+      </div>
+    </div>
+
+    <div class="button-group">
+      <button id="generate-btn"> ساخت QR کد</button>
+      <a id="download-link" href="#" download="qrcode.png">
+        <button>💾 دانلود</button>
+      </a>
+    </div>
+
+    <div class="qr-container" id="qr-container">
+      <div id="qrcode">
+        <div class="empty-state">QR کد شما اینجا نمایش داده می‌شود</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- کتابخانه‌ی qrcodejs از CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
